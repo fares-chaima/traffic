@@ -1,0 +1,87 @@
+[INFO] Selenium started.
+
+[START] AI AGENT STARTED
+
+[SEARCH] Alger (waiting Gemini response)...
+[RAW] 1895 chars received
+[AI] Filtering for Alger via OpenRouter...
+[OK] Extracted 2 events
+[SEARCH] Oran (waiting Gemini response)...
+[RAW] 1931 chars received
+[AI] Filtering for Oran via OpenRouter...
+[OK] Extracted 5 events
+[SEARCH] Sidi Bel Abbes (waiting Gemini response)...
+[RAW] 2097 chars received
+[AI] Filtering for Sidi Bel Abbes via OpenRouter...
+[OK] Extracted 7 events
+[SEARCH] Saida (waiting Gemini response)...
+[RAW] 2386 chars received
+[AI] Filtering for Saida via OpenRouter...
+[OK] Extracted 5 events
+[SEARCH] Tlemcen (waiting Gemini response)...
+[RAW] 2273 chars received
+[AI] Filtering for Tlemcen via OpenRouter...
+[OK] Extracted 7 events
+[SEARCH] Blida (waiting Gemini response)...
+[RAW] 2558 chars received
+[AI] Filtering for Blida via OpenRouter...
+[OK] Extracted 9 events
+[SEARCH] Setif (waiting Gemini response)...
+[RAW] 2552 chars received
+[AI] Filtering for Setif via OpenRouter...
+[OK] Extracted 8 events
+[SEARCH] Constantine (waiting Gemini response)...
+[RAW] 2499 chars received
+[AI] Filtering for Constantine via OpenRouter...
+[OK] Extracted 10 events
+
+[STATS] Total unique events: 50
+
+[SEND] Sent: {'street': 'Rocade Sud', 'type': 'Traffic', 'city': 'Alger', 'latitude': 36.7200375, 'longitude': 3.2523655}
+[SEND] Sent: {'street': "Autoroute de l'Est", 'type': 'Traffic', 'city': 'Alger', 'latitude': 36.7729333, 'longitude': 3.0588445}
+[SEND] Sent: {'street': 'Chemin de Wilaya (CW) 90, au niveau de Hassi Bounif', 'type': 'Accident', 'city': 'Oran', 'latitude': 35.7044415, 'longitude': -0.6502981}
+[SEND] Sent: {'street': 'RN11 (Route des Falaises/Est)', 'type': 'Accident', 'city': 'Oran', 'latitude': 35.7044415, 'longitude': -0.6502981}
+[SEND] Sent: {'street': '4ème boulevard périphérique', 'type': 'Accident', 'city': 'Oran', 'latitude': 35.7044415, 'longitude': -0.6502981}
+[SEND] Sent: {'street': "centre-ville d'Oran", 'type': 'Traffic', 'city': 'Oran', 'latitude': 34.8827943, 'longitude': -1.3105443}
+[SEND] Sent: {'street': 'accès vers Es-Sénia', 'type': 'Traffic', 'city': 'Oran', 'latitude': 35.7044415, 'longitude': -0.6502981}
+[SEND] Sent: {'street': 'RN13 (tronçon Makedra vers Télagh)', 'type': 'Accident', 'city': 'Sidi Bel Abbes', 'latitude': 34.682268, 'longitude': -0.4357555}
+[SEND] Sent: {'street': 'RN95', 'type': 'Accident', 'city': 'Sidi Bel Abbes', 'latitude': 34.4900564, 'longitude': -0.8073612}
+[SEND] Sent: {'street': 'quartier Ben Hammouda', 'type': 'Accident', 'city': 'Sidi Bel Abbes', 'latitude': 34.682268, 'longitude': -0.4357555}
+[SEND] Sent: {'street': 'Boulevard de la Macta', 'type': 'Traffic', 'city': 'Sidi Bel Abbes', 'latitude': 35.1882217, 'longitude': -0.6339657}
+[SEND] Sent: {'street': 'Avenue de la République', 'type': 'Traffic', 'city': 'Sidi Bel Abbes', 'latitude': 34.682268, 'longitude': -0.4357555}
+[SEND] Sent: {'street': 'Rond-point de la cité Mimoun', 'type': 'Traffic', 'city': 'Sidi Bel Abbes', 'latitude': 34.682268, 'longitude': -0.4357555}
+[SEND] Sent: {'street': 'RN07', 'type': 'Accident', 'city': 'Sidi Bel Abbes', 'latitude': 34.7804163, 'longitude': -0.4511968}
+[SEND] Sent: {'street': 'RN6 (Axe Saïda - El Bayadh), zone de Sefid (commune de Sidi Ahmed)', 'type': 'Accident', 'city': 'Saida', 'latitude': 34.743349, 'longitude': 0.2440764}
+[SEND] Sent: {'street': 'RN92 (Axe Saïda - Mascara), commune de Ouled Khaled', 'type': 'Accident', 'city': 'Saida', 'latitude': 34.743349, 'longitude': 0.2440764}
+[SEND] Sent: {'street': 'Centre-Ville & Marché Couvert', 'type': 'Traffic', 'city': 'Saida', 'latitude': 34.743349, 'longitude': 0.2440764}
+[SEND] Sent: {'street': 'Sortie Nord (Vers Mascara)', 'type': 'Traffic', 'city': 'Saida', 'latitude': 34.743349, 'longitude': 0.2440764}
+[SEND] Sent: {'street': "Quartier de l'Hôpital (Ahmed Medeghri)", 'type': 'Traffic', 'city': 'Saida', 'latitude': 34.743349, 'longitude': 0.2440764}
+[SEND] Sent: {'street': 'Nedroma', 'type': 'Accident', 'city': 'Tlemcen', 'latitude': 35.0107602, 'longitude': -1.74805}
+[SEND] Sent: {'street': 'Axe RN22 (Tlemcen - Aïn Témouchent) près de Remchi', 'type': 'Accident', 'city': 'Tlemcen', 'latitude': 34.881789, 'longitude': -1.316699}
+[SEND] Sent: {'street': 'RN35 (Remchi - Maghnia)', 'type': 'Accident', 'city': 'Tlemcen', 'latitude': 34.881789, 'longitude': -1.316699}
+[SEND] Sent: {'street': 'Centre-Ville (Bab El Jiyad / Place de la Mairie)', 'type': 'Traffic', 'city': 'Tlemcen', 'latitude': 34.881789, 'longitude': -1.316699}
+[SEND] Sent: {'street': 'Entrée Est (Chetouane)', 'type': 'Traffic', 'city': 'Tlemcen', 'latitude': 34.881789, 'longitude': -1.316699}
+[SEND] Sent: {'street': 'Rocade Nord', 'type': 'Traffic', 'city': 'Tlemcen', 'latitude': 34.881789, 'longitude': -1.316699}
+[SEND] Sent: {'street': 'hauteurs de Lalla Setti', 'type': 'Accident', 'city': 'Tlemcen', 'latitude': 34.881789, 'longitude': -1.316699}
+[SEND] Sent: {'street': 'Autoroute Est-Ouest (Beni Merad / Chiffa)', 'type': 'Accident', 'city': 'Blida', 'latitude': 36.4705658, 'longitude': 2.8274937}
+[SEND] Sent: {'street': 'échangeur de Oued El Alleug', 'type': 'Accident', 'city': 'Blida', 'latitude': 36.4705658, 'longitude': 2.8274937}
+[SEND] Sent: {'street': 'RN1 (Gorges de la Chiffa)', 'type': 'Accident', 'city': 'Blida', 'latitude': 36.4705658, 'longitude': 2.8274937}
+[SEND] Sent: {'street': 'Ouled Yaïch', 'type': 'Accident', 'city': 'Blida', 'latitude': 36.4970451, 'longitude': 2.8610493}
+[SEND] Sent: {'street': 'Beni Tamou', 'type': 'Accident', 'city': 'Blida', 'latitude': 36.5374705, 'longitude': 2.8206529}
+[SEND] Sent: {'street': 'Boulevard des 20 Mètres', 'type': 'Traffic', 'city': 'Blida', 'latitude': 36.4705658, 'longitude': 2.8274937}
+[SEND] Sent: {'street': 'Entrée Nord de Blida (Bab Dzair)', 'type': 'Traffic', 'city': 'Blida', 'latitude': 36.4705658, 'longitude': 2.8274937}
+[SEND] Sent: {'street': 'RN29 (Vers Soumaa)', 'type': 'Traffic', 'city': 'Blida', 'latitude': 36.4705658, 'longitude': 2.8274937}
+[SEND] Sent: {'street': 'RN28 (Sidi Khaled / Salah Bey)', 'type': 'Accident', 'city': 'Setif', 'latitude': 36.1893494, 'longitude': 5.4046876}
+[SEND] Sent: {'street': 'Autoroute Est-Ouest (Tronçon El Eulma)', 'type': 'Accident', 'city': 'Setif', 'latitude': 36.1893494, 'longitude': 5.4046876}
+[SEND] Sent: {'street': 'RN77 (Sétif - El Eulma)', 'type': 'Accident', 'city': 'Setif', 'latitude': 36.1508973, 'longitude': 5.6879394}
+[SEND] Sent: {'street': "Zone Urbaine (Sétif-Ville) : Les abords du centre commercial Park Mall et de la Place de l'Indépendance", 'type': 'Traffic', 'city': 'Setif', 'latitude': 36.1893494, 'longitude': 5.4046876}
+[SEND] Sent: {'street': 'Entrée Est (El Eulma) : Le transit vers le marché "Dubaï"', 'type': 'Traffic', 'city': 'Setif', 'latitude': 36.1893494, 'longitude': 5.4046876}
+[SEND] Sent: {'street': "Échangeurs de l'autoroute : Sorties de Sétif-Est et Sétif-Ouest", 'type': 'Traffic', 'city': 'Setif', 'latitude': 36.1893494, 'longitude': 5.4046876}
+[SEND] Sent: {'street': 'zone industrielle El Eulma', 'type': 'Blocked', 'city': 'Setif', 'latitude': 36.1379715, 'longitude': 5.692365}
+[SEND] Sent: {'street': "ruelles adjacentes à l'effondrement dans la vieille ville", 'type': 'Blocked', 'city': 'Constantine', 'latitude': 36.3641642, 'longitude': 6.6084281}
+[SEND] Sent: {'street': "Axe RN27 (Constantine - Jijel), près de Beni H'midène", 'type': 'Accident', 'city': 'Constantine', 'latitude': 36.3641642, 'longitude': 6.6084281}
+[SEND] Sent: {'street': "RN3, près de l'aéroport Mohamed Boudiaf", 'type': 'Accident', 'city': 'Constantine', 'latitude': 36.3641642, 'longitude': 6.6084281}
+[SEND] Sent: {'street': "RN79, à l'entrée de la ville nouvelle Ali Mendjeli", 'type': 'Accident', 'city': 'Constantine', 'latitude': 36.3641642, 'longitude': 6.6084281}
+[SEND] Sent: {'street': 'Pont Salah Bey (Transrhumel)', 'type': 'Traffic', 'city': 'Constantine', 'latitude': 36.3641642, 'longitude': 6.6084281}
+[SEND] Sent: {'street': 'Ali Mendjeli (Unités de voisinage)', 'type': 'Blocked', 'city': 'Constantine', 'latitude': 36.3641642, 'longitude': 6.6084281}
+[SEND] Sent:

@@ -1,0 +1,27 @@
+{
+    "name": "laravel/traffic-hub-standalone",
+    "type": "project",
+    "description": "Traffic Hub Standalone Platform Extract.",
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^11.0",
+        "laravel/sanctum": "^4.0",
+        "laravel/tinker": "^2.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "TrafficHub\\Core\\": "core/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "platform": {
+            "php": "8.2.30"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

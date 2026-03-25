@@ -1,0 +1,111 @@
+{
+  "name": "Traffic Scraper + AI Structurer",
+  "nodes": [
+    {
+      "parameters": {
+        "url": "https://infotraficalgerie.dz/",
+        "responseFormat": "string"
+      },
+      "id": "1",
+      "name": "Scrape Website",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 1,
+      "position": [200, 300]
+    },
+    {
+      "parameters": {
+        "functionCode": "const html = $json[\"body\"];\n\n// simple extraction (you can improve later)\nreturn [{ json: { raw: html.slice(0, 1000) } }];"
+      },
+      "id": "2",
+      "name": "Extract Raw Data",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [400, 300]
+    },
+    {
+      "parameters": {
+        "requestMethod": "POST",
+        "url": "https://openrouter.ai/api/v1/chat/completions",
+        "jsonParameters": true,
+        "options": {},
+        "bodyParametersJson": "{\n  \"model\": \"openai/gpt-4o-mini\",\n  \"messages\": [\n    {\n      \"role\": \"system\",\n      \"content\": \"Extract traffic incidents and return JSON array only with fields: street, type, latitude, longitude\"\n    },\n    {\n      \"role\": \"user\",\n      \"content\": \"{{$json[\"raw\"]}}\"\n    }\n  ],\n  \"response_format\": {\"type\": \"json_object\"}\n}"
+      },
+      "id": "3",
+      "name": "OpenRouter Structuring",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 1,
+      "position": [600, 300],
+      "credentials": {}
+    },
+    {
+      "parameters": {
+        "functionCode": "const content = $json[\"choices\"][0][\"message\"][\"content\"];\nconst parsed = JSON.parse(content);\n\n// if multiple items\nif (Array.isArray(parsed)) {\n  return parsed.map(item => ({ json: item }));\n}\n\nreturn [{ json: parsed }];"
+      },
+      "id": "4",
+      "name": "Parse JSON",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [800, 300]
+    },
+    {
+      "parameters": {
+        "requestMethod": "POST",
+        "url": "http://traffic.test/api/v1/report",
+        "jsonParameters": true,
+        "options": {},
+        "bodyParametersJson": "{\n  \"street\": \"{{$json[\"street\"]}}\",\n  \"type\": \"{{$json[\"type\"]}}\",\n  \"latitude\": {{$json[\"latitude\"]}},\n  \"longitude\": {{$json[\"longitude\"]}}\n}"
+      },
+      "id": "5",
+      "name": "Send to API",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 1,
+      "position": [1000, 300]
+    }
+  ],
+  "connections": {
+    "Scrape Website": {
+      "main": [
+        [
+          {
+            "node": "Extract Raw Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Raw Data": {
+      "main": [
+        [
+          {
+            "node": "OpenRouter Structuring",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenRouter Structuring": {
+      "main": [
+        [
+          {
+            "node": "Parse JSON",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse JSON": {
+      "main": [
+        [
+          {
+            "node": "Send to API",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
